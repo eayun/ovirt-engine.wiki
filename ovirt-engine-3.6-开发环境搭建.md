@@ -37,6 +37,21 @@
   gpgcheck=0
 请替换掉“@DIST@”,"fc"代表Fedora "el"代表Centos/RHEL
 
+或者从内网 yum 镜像安装，以加块安装速度：
+~~~
+[ovirt-36]
+name=ovirt 3.6
+baseurl=http://192.168.9.60/pulp/repos/ovirt-36/el7/
+gpgcheck=0
+enabled=1
+
+[ovirt-36-static]
+name=ovirt 3.6 snapshot static
+baseurl=http://192.168.9.60/pulp/repos/ovirt-36-snap-static/el7/
+gpgcheck=0
+enabled=1
+~~~
+
 系统设置
 创建至少10240个文件描述符的locales，创建下列文件，使用构建的用户替换<user>，然后注销/登录：
 /etc/security/limits.d/10-nofile.conf
