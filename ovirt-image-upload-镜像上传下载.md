@@ -27,7 +27,7 @@ engine更新ImageUpload实体，通知UI可以传输数据。返回UI transfer t
 通过插件解析ticket，数据将以块的形式发送到存储域里之前创建好的磁盘/ISO中
 ###流程图
 
- ![上传流程图](../image/上传流程图.png)
+ ![上传流程图](上传流程图.png)
 
 ###上传文件
 >
