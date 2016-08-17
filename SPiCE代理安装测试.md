@@ -41,6 +41,7 @@ SPICE Proxy 是一个连接SPICE客户端与客户的工具。当SPICE客户端�
 * 2 重启ovirt-engine服务
 
     ```# service ovirt-engine restart```
+
 ####关闭SPICE代理
 
 * 1 登陆到manager
