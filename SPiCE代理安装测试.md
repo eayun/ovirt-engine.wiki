@@ -12,6 +12,7 @@ SPICE Proxy 是一个连接SPICE客户端与客户的工具。当SPICE客户端�
    ```http_access deny CONNECT !SSL_ports```
 改成
    ```http_access deny CONNECT !Safe_ports```
+
 如果已经存在两个配置则注销掉第一条配置
 
 * 3 重启代理服务
@@ -60,7 +61,9 @@ SPICE Proxy 是一个连接SPICE客户端与客户的工具。当SPICE客户端�
   - 查看文档里面出现squid protocol://[host]:[port]
   - 即访问终端使用了SPICE Proxy
 
+
 ##测试方法
+
 ###测试环境
 * 1 安装管理平台，并且安装spice代理
 * 2 管理平台上有两个主机
