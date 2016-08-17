@@ -35,8 +35,8 @@ SPICE Proxy 是一个连接SPICE客户端与客户的工具。当SPICE客户端�
 
     ```someProxy格式 http://[host]:[port]```
 
-    ```http://proxyname.example.com:3128```
-####注意
+    ```例如：http://proxyname.example.com:3128```
+
     **someProxy**指安装了squid 的地址，squid 是安装在管理平台上的，管理平台配置了SpiceProxyDefault后spice 客户端就会去 someProxy 连接spice 服务端.
 
 * 2 重启ovirt-engine服务
